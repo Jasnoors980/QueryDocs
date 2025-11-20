@@ -1,0 +1,25 @@
+# Ignore virtual environments
+venv/
+env/
+ENV/
+
+# Ignore large/binary/model files
+*.dll
+*.so
+*.bin
+*.ckpt
+*.onnx
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local PDF vector DB
+PDF_ChromaDB/
+
+# Ignore temp folders
+tmp/
+
+# Ignore logs & local data
+*.log
+*.sqlite3
