@@ -27,7 +27,7 @@
 - **Chat Interface**: Easy-to-use chat interface for interacting with the PDF content.
 - **Download the chat conversion**.
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Clone the Repository**:
    Clone the repository to your local machine:
@@ -52,7 +52,7 @@
 
      ```
 
-### 🎮 Running the Application
+###  Running the Application
 
 Run the app using the following command:
 
